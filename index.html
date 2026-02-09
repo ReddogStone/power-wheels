@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Power Wheels - Phase 1</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Power Wheels</h1>
+      <p class="subhead">Phase 1 Prototype</p>
+
+      <canvas id="game-canvas" width="640" height="220" aria-label="Game visualization"></canvas>
+
+      <section class="stats" aria-label="Game stats">
+        <div><span>Power</span><strong id="power-value">0</strong></div>
+        <div><span>Power/sec</span><strong id="dpower-value">0</strong></div>
+        <div><span>Wheel Type</span><strong id="wheel-type-value">Wheel</strong></div>
+        <div><span>Spin State</span><strong id="spin-value">Idle</strong></div>
+        <div><span>Wheels</span><strong id="wheels-value">1</strong></div>
+        <div><span>Robots</span><strong id="robots-value">0</strong></div>
+        <div><span>Run Time</span><strong id="runtime-value">00:00</strong></div>
+      </section>
+
+      <section class="actions" aria-label="Actions">
+        <button id="spin-btn" type="button">Spin Wheels</button>
+        <button id="buy-wheel-btn" type="button">Buy Wheel</button>
+        <button id="compactify-btn" type="button">Compactify Wheels</button>
+        <button id="buy-robot-btn" type="button">Buy Robot</button>
+        <button id="restart-btn" type="button">Restart Run</button>
+      </section>
+    </main>
+
+    <script type="module" src="./game/main.js"></script>
+  </body>
+</html>
